@@ -1,0 +1,2 @@
+# IEM definition files: keep the exact bytes (UTF-8 BOM, CRLF), no line-ending conversion
+*.txt -text

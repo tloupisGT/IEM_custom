@@ -1,0 +1,11 @@
+# Only the files listed below are tracked; anything else in this folder stays local
+/*
+!/.gitignore
+!/.gitattributes
+!/Applications/
+!/IndexKits/
+!/SamplePrepKits/
+!/Genotypos_index_list.xlsx
+!/Genotypos 8bp similar indexes.xlsx
+# Excel lock files
+~$*
